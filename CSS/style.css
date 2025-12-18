@@ -1,0 +1,206 @@
+
+/* selector {
+
+ property : value;
+
+}
+*/
+
+.myDisplay {
+    padding: 25px;
+    background-color: aqua;
+    position: sticky;
+    top: 0;
+}
+body {
+
+background: url(https://img-s-msn-com.akamaized.net/tenant/amp/entityid/BB1msKEy?w=0&h=0&q=60&m=6&f=jpg&u=t); 
+background-size: 1366px 768px;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+
+.header a{
+
+    border: 2px solid palevioletred;
+    display: inline-block;
+    color: aqua;
+    text-decoration: none;
+    font-size: 25px;
+    margin-left: 50px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    padding: 10px;
+}
+
+.navbar {
+    max-width: 500px;
+    border: 2px solid red;
+    padding: 15px;
+    margin: auto;
+    outline: 10px solid green;
+    background-color: lightgrey;
+    font-family: "Roboto", sans-serif;
+}
+
+.navbar p{
+    text-indent: 50px;
+   
+}
+
+.fas {
+    color: black;
+}
+
+#innerlink {
+
+    display: block;
+    width: 150px;
+    margin: auto;
+    padding: 25px;
+    background-color: lightgreen;
+    border-radius: 20px 20px;
+    text-decoration: none;
+}
+#innerlink:link{
+
+   background-color:yellow;
+   color: white;
+}
+#innerlink:visited {
+
+   background-color: red;
+   color: white;
+}
+
+
+#innerlink:hover {
+
+   background-color: green;
+   color: white;
+}
+#innerlink:checked {
+
+   background-color: black;
+   color: white;
+}
+
+.listClass {
+
+    margin: auto;
+    width: 30%;
+    background-color: lightskyblue;
+    padding: 50px;
+    margin-top: 100px;
+
+}
+
+.listClass ol li{
+
+    color: darkmagenta;
+    padding: 10px;
+    font-size: 30px;
+    background-color:lightgray;
+}
+
+/* Table design starts here */
+
+.myTable {
+
+    padding: 200px;
+    margin: auto;
+    background-color: lightcoral;
+    margin-top: 20px;
+}
+
+.myTable:hover {
+    opacity: 0.5;
+}
+
+.tableContainer{
+
+    width:30%;
+    margin: auto;
+    padding: 50px;
+    background-color: blue;
+}
+
+.tableContainer table{
+    border: 2px solid black;
+    border-collapse: collapse;
+    
+}
+
+.tableContainer table thead tr th{
+    border: 2px solid black;
+    border-collapse: collapse;  
+    color: white;
+    background-color: green;
+    padding: 20px;
+}
+
+.tableContainer table tbody tr td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    background-color: white;
+    padding: 20px;
+}
+
+.tableContainer table tfoot tr td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    background-color: white;
+    padding: 20px;
+}
+/* 
+body {
+
+    background-color: lightblue;
+    border: 2px solid black;
+
+} */
+
+
+.float {
+    border: 2px solid black;
+    overflow: auto;
+}
+
+.float p{
+    text-align: center;
+}
+
+#myimg{
+    float: left;
+}
+h1 {
+
+    display: inline;       
+    color: rgb(20, 6, 6);
+    border: 2px dotted black;
+}
+
+p {
+
+    color: blueviolet;
+
+}
+
+#second_paragraph {
+
+    color: darkslategray;
+    
+}
+
+.green {
+
+    color: green;
+
+}
+
+
+h1, h2, h3 {
+
+    text-transform: uppercase;
+
+}
